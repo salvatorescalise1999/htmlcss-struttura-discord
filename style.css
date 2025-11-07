@@ -90,3 +90,20 @@
 .row-reverse{
     flex-direction: row-reverse;
 }
+
+.green-container{
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.green-content{
+    background-color: green;
+    display: flex;
+    height: 90%;
+    width: 60%;
+    border: 2px dashed black;
+
+}
