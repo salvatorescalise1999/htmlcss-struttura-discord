@@ -3,3 +3,37 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+.flex-container{
+    background-color: lightskyblue;
+    display: flex;
+    height: 60px;
+     justify-content: center;
+
+}
+
+.container {
+    display: flex;
+    background-color: orange;
+    flex-direction: row;
+    width: 50%;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+    border: 2px dashed black;
+    
+}
+
+.link{
+    display: flex ;
+    flex-direction: row;
+    list-style: none;
+    border-left:3px dashed black;
+    border-right:3px dashed black;
+    width: 50%;
+     height: 100%;
+         align-items: center;
+    justify-content: space-evenly;
+    
+    
+}
